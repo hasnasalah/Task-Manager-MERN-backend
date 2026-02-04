@@ -62,3 +62,11 @@ The app supports JWT authentication, GitHub OAuth, and role-based authorization 
 
 ```bash
 git clone https://github.com/hasnasalah/Task-manager-backend
+```
+## Depoyed URLs
+
+for frontend: 
+https://task-manager-mern-app-frontend.onrender.com
+
+for backend:
+https://task-manager-mern-backend-v8k5.onrender.com
