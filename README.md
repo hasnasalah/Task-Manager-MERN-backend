@@ -48,9 +48,10 @@ The app supports JWT authentication, GitHub OAuth, and role-based authorization 
 * dotenv
 
 * Postman (API testing)
+
  ## Envirenement variables
 
-- `REACT_APP_SECRET_KEY` – Secret key for authentication
+- `CLIENT_ORIGIN` = Secret key for authentication
 - `PORT`=backend Port
 - `CLIENT_ORIGIN`=URL of the frontend
 - `URI`=MongoDB connection
@@ -70,3 +71,7 @@ https://task-manager-mern-app-frontend.onrender.com
 
 for backend:
 https://task-manager-mern-backend-v8k5.onrender.com
+
+## Frontend GitHUb repositry
+
+https://github.com/hasnasalah/Task-Manager-MERN-App-Frontend
