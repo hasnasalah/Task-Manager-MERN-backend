@@ -3,7 +3,13 @@ const bcrypt = require('bcrypt');
 const mongoose=require("mongoose");
  
 const userSchema = new Schema({
-  username: {
+  firstName: {
+    type: String,
+    required: true,
+    unique: true,
+    trim: true,
+  },
+   lastName: {
     type: String,
     required: true,
     unique: true,
@@ -15,11 +21,6 @@ const userSchema = new Schema({
     unique: true,
     match: [/.+@.+\..+/, 'Must use a valid email address'],
   },
-    githubId: {
-      type: String,
-      unique: true,
-      sparse: true, // allows multiple users with no githubId
-    },
   password: {
     type: String,
     minlength: 5,

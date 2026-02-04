@@ -33,7 +33,8 @@ async function login(req,res){
     }
   const payload = {
   _id: user._id,
-  username: user.username,
+  firstName: user.firstName,
+  lastName:user.lastName,
   email: user.email,
 };
  

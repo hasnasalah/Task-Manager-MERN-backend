@@ -13,18 +13,23 @@ const TaskSchema = new Schema(
     status: {
         type:String,
        enum:{values:[
-     "To Do","In Progress","Done",]
+     "todo","in-progress","done",]
     },
         default:"To Do",
+   },
+   priority:{
+    type:String,
+    enum:{values:["Low","Medium","High"],default:"Medium"}
    },
     project: {
       type: Schema.Types.ObjectId,
       ref: "Project",
       required: true
     }
+  }
   ,
- timestamps: true
-}
+ {timestamps: true}
+
 );
 const Task=model("Task", TaskSchema);
 

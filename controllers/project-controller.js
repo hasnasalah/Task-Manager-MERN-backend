@@ -27,6 +27,7 @@ async function createProject(req, res){
     const project = await Project.create({
        name: req.body.name,
       description: req.body.description,
+      DueDate:req.body.DueDate,
       user: req.user._id
      
     });
@@ -81,4 +82,34 @@ async function deleteProject(req, res){
     res.status(500).json(err);
   }
 }
-module.exports={deleteProject,updateProject,createProject,getAllProjects,getSingleProject}
+async function seedProjects(req, res) {
+  try {
+    await Project.deleteMany({});
+    await Project.create(
+      {
+        name: "Title 1",
+        description: "Body 1",
+        DueDate:"2026-02-26",
+         user:"697e4c6ee76045a05e2b0c8f"
+      },
+      {
+        name: "Title 2",
+        description: "Body 2",
+        DueDate:"2026-02-26",
+         user: "697e4c6ee76045a05e2b0c8f"
+      },
+      {
+        name: "Title 3",
+        description: "Body 3",
+        DueDate:"2026-02-26",
+         user:"697e4c6ee76045a05e2b0c8f"
+      },
+    );
+    res.status(201).json({ message: "Database seeded." });
+  } catch(error) {
+    console.error(error);
+    res.status(400).json({ error: error.message });
+  }
+}
+
+module.exports={deleteProject,updateProject,createProject,getAllProjects,getSingleProject,seedProjects}

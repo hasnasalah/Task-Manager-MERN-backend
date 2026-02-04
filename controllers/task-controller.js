@@ -36,6 +36,7 @@ async function createTask(req, res){
        title: req.body.title,
       description: req.body.description,
       status:req.body.status,
+      priority:req.body.priority,
      project:req.params.projectId
      
     });

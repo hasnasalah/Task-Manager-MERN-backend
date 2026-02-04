@@ -45,10 +45,20 @@ The app supports JWT authentication, GitHub OAuth, and role-based authorization 
 
 * bcrypt
 
-* Passport.js
-
-* GitHub OAuth
-
 * dotenv
 
 * Postman (API testing)
+ ## Envirenement variables
+
+- `REACT_APP_SECRET_KEY` – Secret key for authentication
+- `PORT`=backend Port
+- `CLIENT_ORIGIN`=URL of the frontend
+- `URI`=MongoDB connection
+- `JWT_SECRET`=Secret key for authentication
+
+## Setup
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/hasnasalah/Task-manager-backend
